@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T01:01:52.291Z",
+  "updatedAt": "2026-12-08T09:32:11.018Z",
   "counts": {
     "estoquetransfer": 127,
-    "estoqueeadi": 3,
+    "estoqueeadi": 0,
     "compratransfer": 12,
-    "consumotransfer": 763
+    "consumotransfer": 780
   }
 }
